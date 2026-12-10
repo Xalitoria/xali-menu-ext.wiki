@@ -1,1 +1,1 @@
-**XaliMenu Extensions** — [Repository](https://github.com/Xalitoria/xali-menu-ext) · [README](https://github.com/Xalitoria/xali-menu-ext/blob/main/README.md) · [Issues](https://github.com/Xalitoria/xali-menu-ext/issues)
+Documentation has moved to **[wiki.xalitoria.com/xali-menu-ext/](https://wiki.xalitoria.com/xali-menu-ext/)** · [All Xalitoria Docs](https://wiki.xalitoria.com/)

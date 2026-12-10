@@ -1,21 +1,9 @@
-### Getting Started
+**XaliMenu Extensions**
 
-- [Home](Home)
-- [Installation](Installation)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-menu-ext/).
 
-### Extensions
-
-- [EssentialsX Extension](EssentialsX-Extension)
-
-### Reference & Support
-
-- [Development](Development)
-- [Troubleshooting](Troubleshooting)
-
-### Links
-
-- [Repository](https://github.com/Xalitoria/xali-menu-ext)
-- [README](https://github.com/Xalitoria/xali-menu-ext/blob/main/README.md)
-- [XaliMenu Wiki](https://github.com/Xalitoria/xali-menu/wiki)
-- [Releases](https://github.com/Xalitoria/xali-menu-ext/releases)
-- [Issues](https://github.com/Xalitoria/xali-menu-ext/issues)
+- [Overview](https://wiki.xalitoria.com/xali-menu-ext/)
+- [Installation](https://wiki.xalitoria.com/xali-menu-ext/installation/)
+- [EssentialsX Extension](https://wiki.xalitoria.com/xali-menu-ext/essentialsx-extension/)
+- [Development](https://wiki.xalitoria.com/xali-menu-ext/development/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-menu-ext/troubleshooting/)
